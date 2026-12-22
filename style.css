@@ -11,7 +11,7 @@ section{animation:appear .5s ease both}
 .cover p{color:#324d65}
 .cover .primary{background:#215782}
 .cover .primary:enabled:hover{background:#163e61}
-.portrait{background:linear-gradient(transparent 60%,#10294480),url(fotos/25.webp) center 51%/cover;height:30vh;height:30svh;display:grid;place-items:end center;padding:22px;color:#f5faff}
+.portrait{background:linear-gradient(transparent 60%,#09223bee),url(fotos/capa.webp) center 48%/cover;height:30vh;height:30svh;display:grid;place-items:end center;padding:10px;color:#f5faff}
 .portrait span{font:italic 26px C;display:flex;align-items:center;gap:15px}
 .portrait span:before,.portrait span:after,.rule:before,.rule:after{content:'';width:46px;height:1px;background:currentColor;opacity:.55}
 .letter,.round{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:32px 7%}
@@ -63,7 +63,7 @@ p{margin-bottom:40px}
 header div{font-size:42px}
 }
 @media(max-width:759px) and (max-height:760px){
-.portrait{height:24svh;padding:12px}
+.portrait{height:30svh;padding:10px}
 .cover .letter{padding:18px 6%}
 .leaf{width:40px;margin:0}
 .rule{margin:12px 0}
