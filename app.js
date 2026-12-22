@@ -31,7 +31,7 @@ function render(){
       <div class="line"><div style="width:${100*(step+1)/12}%"></div></div>
       <div class="pair">${['A','B'].map((letter,j)=>`
       <button class="photo" aria-pressed="${answers[step]===letter}">
-      <img src="fotos/${step*2+j+1}.webp" alt=""><span>${letter}</span></button>`).join('')}</div>
+      <img src="fotos/${step*2+j+1}.webp${step===0?"?v=2":""}" alt=""><span>${letter}</span></button>`).join('')}</div>
       <button class="primary next" ${answers[step]?'':'disabled'}>${step===11?'Concluir':'Avançar'}</button></section>`
     const photos = main.querySelectorAll('.photo')
     photos.forEach(btn=>btn.onclick=()=>{
